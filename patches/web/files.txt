@@ -2,7 +2,7 @@
 # patches/web/<project>.patch, merged by hand with Snap64 Recomp's from the N64Recomp-browser commit below. The build
 # merges in what the web has changed in them since (apply.cmake --since), and stops only where that meets the port's
 # own lines: then merge it into patches/web/<project>.patch by hand and move the commit below to the one merged from.
-# merged from N64Recomp-browser d428740d51d376f1e909dc6ca1fe78653deae75b
+# merged from N64Recomp-browser c69ca1fc525bae20ed62ba89f49c16f5f68be663
 rt64 CMakeLists.txt
 rt64 src/gbi/rt64_gbi_rdp.cpp
 rt64 src/gui/rt64_file_dialog.cpp
