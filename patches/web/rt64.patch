@@ -4618,8 +4618,8 @@ index e7de418..0883780 100644
 +                    }
 +
 +                    transformMap.rigidBody.linearVelocity = cur[3].xyz - moved[3].xyz;
-+                    transformMap.rigidBody.updateDecomposition(moved, group.decompose);
-+                    transformMap.rigidBody.updateDecomposition(cur, group.decompose);
++                    // Pokemon Snap port: its updateDecomposition takes the pair at once.
++                    transformMap.rigidBody.updateDecomposition(moved, cur, group.decompose);
 +                    transformMap.movedPrev = moved;
 +                    transformMap.moved = true;
 +                }
